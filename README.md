@@ -54,6 +54,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0973-k-closest-points-to-origin) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/1004-max-consecutive-ones-iii) |
+| [1046-last-stone-weight](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/1046-last-stone-weight) |
 | [1089-duplicate-zeros](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/1089-duplicate-zeros) |
 | [1200-minimum-absolute-difference](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/1200-minimum-absolute-difference) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -278,6 +279,7 @@
 | [0658-find-k-closest-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3013-divide-an-array-into-subarrays-with-minimum-cost-ii) |
