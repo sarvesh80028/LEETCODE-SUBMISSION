@@ -177,6 +177,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0268-missing-number) |
+| [0295-find-median-from-data-stream](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0645-set-mismatch) |
@@ -280,6 +281,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0912-sort-an-array) |
@@ -395,6 +397,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0151-reverse-words-in-a-string) |
 | [0234-palindrome-linked-list](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0283-move-zeroes) |
+| [0295-find-median-from-data-stream](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0295-find-median-from-data-stream) |
 | [0392-is-subsequence](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0392-is-subsequence) |
 | [0633-sum-of-square-numbers](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0658-find-k-closest-elements) |
@@ -532,6 +535,7 @@
 | [0155-min-stack](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0232-implement-queue-using-stacks) |
+| [0295-find-median-from-data-stream](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0295-find-median-from-data-stream) |
 | [0303-range-sum-query-immutable](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0303-range-sum-query-immutable) |
 ## Number Theory
 |  |
@@ -724,4 +728,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0973-k-closest-points-to-origin) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
