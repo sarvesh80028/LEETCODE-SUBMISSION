@@ -627,6 +627,7 @@
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0938-range-sum-of-bst) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -676,6 +677,7 @@
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0671-second-minimum-node-in-a-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0938-range-sum-of-bst) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -687,6 +689,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0226-invert-binary-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
