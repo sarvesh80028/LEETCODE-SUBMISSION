@@ -26,10 +26,10 @@ class Solution {
             if(!visited[row][col] && grid[row][col]=='1'){
                 visited[row][col] = true;
 
-                if(row>0 && col<n) bfs(row-1,col,visited,grid);
-                if(row<m-1 && col<n) bfs(row+1,col,visited,grid);
-                if(col>0) bfs(row,col-1,visited,grid);
-                if(col<n-1) bfs(row,col+1,visited,grid);
+                if(row>0) q.add(new Pair(row-1,col));
+                if(row<m-1) q.add(new Pair(row+1,col));
+                if(col>0) q.add(new Pair(row,col-1));
+                if(col<n-1) q.add(new Pair(row,col+1));
             }
         }
     }
