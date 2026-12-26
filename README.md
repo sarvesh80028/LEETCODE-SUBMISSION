@@ -106,6 +106,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3875-construct-uniform-parity-array-i) |
 ## String
 |  |
@@ -200,6 +201,7 @@
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3731-find-missing-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3731-find-missing-elements) |
 | [3745-maximize-expression-of-three-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3745-maximize-expression-of-three-elements) |
+| [3842-toggle-light-bulbs](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -241,6 +243,7 @@
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -313,6 +316,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3701-compute-alternating-sum) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
