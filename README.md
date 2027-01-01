@@ -157,6 +157,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0658-find-k-closest-elements) |
@@ -762,4 +763,8 @@
 | ------- |
 | [0547-number-of-provinces](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0841-keys-and-rooms) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sarvesh80028/LEETCODE-SUBMISSION/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
